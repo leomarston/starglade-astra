@@ -1,5 +1,18 @@
 # Starglade
 
+**[▶ Play this GitHub Pages copy](https://leomarston.github.io/starglade-astra/)** · [Kevin Ngo’s original repository](https://github.com/kevintngo/starglade-astra)
+
+## Gameplay gallery
+
+<a href="starglade-title.jpg"><img src="starglade-title.jpg" width="48%" alt="Starglade title screen"></a>
+<a href="starglade-pilots.jpg"><img src="starglade-pilots.jpg" width="48%" alt="Aster Reach pilot selection"></a>
+<a href="starglade-palma.jpg"><img src="starglade-palma.jpg" width="48%" alt="Hotel Palma pilot selection"></a>
+<a href="starglade-jackpot.jpg"><img src="starglade-jackpot.jpg" width="48%" alt="Jackpot City pilot selection"></a>
+<a href="starglade-match.jpg"><img src="starglade-match.jpg" width="48%" alt="A live 5v5 match in Jackpot City"></a>
+
+This fork preserves the published browser release and its assets. It does not contain the separate, unbundled development project.
+
+
 [![Sola and Vesk clash above Aster Reach](./starglade.jpg)](https://kevintngo.github.io/starglade-astra/)
 
 **[Play Starglade in your browser](https://kevintngo.github.io/starglade-astra/)**
